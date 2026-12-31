@@ -48,32 +48,32 @@ class Settings:
         settings = QgsSettings()
         settings.beginGroup("lantmateriet", QgsSettings.Section.Plugins)
         return cls(
-            ngp_enabled=bool(settings.value("ngp_enabled", False)),
+            ngp_enabled=settings.value("ngp_enabled", False, type=bool),
             ngp_authcfg=settings.value("ngp_authcfg", ""),
             ngp=settings.value("ngp", "production"),
-            ovrig_enabled=bool(settings.value("ovrig_enabled", False)),
+            ovrig_enabled=settings.value("ovrig_enabled", False, type=bool),
             ovrig_authcfg=settings.value("ovrig_authcfg", ""),
             ovrig=settings.value("ovrig", "production"),
-            fastighetsindelning_direkt_enabled=bool(
-                settings.value("fastighetsindelning_direkt_enabled", False)
+            fastighetsindelning_direkt_enabled=settings.value(
+                "fastighetsindelning_direkt_enabled", False, type=bool
             ),
-            belagenhetsadress_direkt_enabled=bool(
-                settings.value("belagenhetsadress_direkt_enabled", False)
+            belagenhetsadress_direkt_enabled=settings.value(
+                "belagenhetsadress_direkt_enabled", False, type=bool
             ),
-            fastighet_direkt_enabled=bool(
-                settings.value("fastighet_direkt_enabled", False)
+            fastighet_direkt_enabled=settings.value(
+                "fastighet_direkt_enabled", False, type=bool
             ),
-            registerbeteckning_direkt_enabled=bool(
-                settings.value("registerbeteckning_direkt_enabled", False)
+            registerbeteckning_direkt_enabled=settings.value(
+                "registerbeteckning_direkt_enabled", False, type=bool
             ),
-            gemensamhetsanlaggning_direkt_enabled=bool(
-                settings.value("gemensamhetsanlaggning_direkt_enabled", False)
+            gemensamhetsanlaggning_direkt_enabled=settings.value(
+                "gemensamhetsanlaggning_direkt_enabled", False, type=bool
             ),
-            ortofoto_nedladdning_enabled=bool(
-                settings.value("ortofoto_nedladdning_enabled", False)
+            ortofoto_nedladdning_enabled=settings.value(
+                "ortofoto_nedladdning_enabled", False, type=bool
             ),
-            hojdgrid_nedladdning_enabled=bool(
-                settings.value("hojdgrid_nedladdning_enabled", False)
+            hojdgrid_nedladdning_enabled=settings.value(
+                "hojdgrid_nedladdning_enabled", False, type=bool
             ),
         )
 

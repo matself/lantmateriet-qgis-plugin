@@ -15,6 +15,7 @@ Detta format är baserat på [Keep a Changelog](https://keepachangelog.com/sv/) 
 * Lägg till tjänster i Datakällor hoppar över NGP-tjänster som autentiseringen saknar behörighet till
 * Korrigera fel vid omladdning av pluginet (`unload`)
 * Korrigera krasch i QGIS 4 när åtkomstnycklar skapas (`Accepted` saknades på dialogklassen)
+* Korrigera att avstängda tjänster lästes in som påslagna efter omstart
 
 ## 1.0.1 - 2025-09-26
 
